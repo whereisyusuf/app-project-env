@@ -16,9 +16,9 @@ spec:
       valuesObject:
         clusterName: "dev-cluster"
         location: "centralindia"
-        subscriptionID: "7c845bfe-ff18-48d2-a954-73c0934e9a6e"
-        clientID: "a8e69336-310f-4cf3-b9b5-9a0f5fce1b92"
-        tenantID: "16b3c013-d300-468d-ac64-7eda0820b6d3"
+        subscriptionID: ""
+        clientID: ""
+        tenantID: ""
         authMode: "workloadidentity"
         kubernetesVersion: v1.32.7
         clusterNetwork: "overlay"
